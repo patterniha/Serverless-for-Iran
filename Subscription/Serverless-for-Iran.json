@@ -6,7 +6,7 @@
             "donate2": "USDT (TRC20): TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o",
             "donate3": "TON (TON): UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i"
         },
-        "remarks": "Serverless-v67-fragA",
+        "remarks": "Serverless-v68-fragA",
         "version": {
             "min": "26.11.23"
         },
@@ -35,17 +35,17 @@
                     "2a06:98c1:3122::",
                     "2a06:98c1:3101::6812:202f",
                     "2a06:98c1:3123::",
-                    "188.114.97.4"
+                    "188.114.99.0"
                 ],
                 "cloudflare.redirect": [
                     "2606:4700:4408::ac40:9bd1",
                     "2a06:98c1:3122::",
                     "2a06:98c1:3101::6812:202f",
                     "2a06:98c1:3123::",
-                    "188.114.97.4"
+                    "188.114.99.0"
                 ],
                 "x.redirect": [
-                    "188.114.97.4"
+                    "188.114.99.0"
                 ]
             },
             "servers": [
@@ -845,7 +845,7 @@
             "donate2": "USDT (TRC20): TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o",
             "donate3": "TON (TON): UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i"
         },
-        "remarks": "Serverless-v67-fragB",
+        "remarks": "Serverless-v68-fragB",
         "version": {
             "min": "26.11.23"
         },
@@ -874,17 +874,17 @@
                     "2a06:98c1:3122::",
                     "2a06:98c1:3101::6812:202f",
                     "2a06:98c1:3123::",
-                    "188.114.97.4"
+                    "188.114.99.0"
                 ],
                 "cloudflare.redirect": [
                     "2606:4700:4408::ac40:9bd1",
                     "2a06:98c1:3122::",
                     "2a06:98c1:3101::6812:202f",
                     "2a06:98c1:3123::",
-                    "188.114.97.4"
+                    "188.114.99.0"
                 ],
                 "x.redirect": [
-                    "188.114.97.4"
+                    "188.114.99.0"
                 ]
             },
             "servers": [
@@ -1684,7 +1684,7 @@
             "donate2": "USDT (TRC20): TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o",
             "donate3": "TON (TON): UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i"
         },
-        "remarks": "Serverless-v67-oob",
+        "remarks": "Serverless-v68-oob",
         "version": {
             "min": "26.11.23"
         },
@@ -1713,17 +1713,17 @@
                     "2a06:98c1:3122::",
                     "2a06:98c1:3101::6812:202f",
                     "2a06:98c1:3123::",
-                    "188.114.97.4"
+                    "188.114.99.0"
                 ],
                 "cloudflare.redirect": [
                     "2606:4700:4408::ac40:9bd1",
                     "2a06:98c1:3122::",
                     "2a06:98c1:3101::6812:202f",
                     "2a06:98c1:3123::",
-                    "188.114.97.4"
+                    "188.114.99.0"
                 ],
                 "x.redirect": [
-                    "188.114.97.4"
+                    "188.114.99.0"
                 ]
             },
             "servers": [
